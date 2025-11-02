@@ -1,0 +1,13 @@
+# Файли IDE
+.idea/
+
+# Залежності
+node_modules/
+
+# Збірка
+dist/
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
